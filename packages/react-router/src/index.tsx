@@ -279,6 +279,12 @@ export { lazyFn, SearchParamError } from '@tanstack/router-core'
 export { RouterProvider, RouterContextProvider } from './RouterProvider'
 export type { RouterProps } from './RouterProvider'
 
+export { RouteAnnouncer } from './RouteAnnouncer'
+export type {
+  RouteAnnouncerContext,
+  RouteAnnouncerProps,
+} from './RouteAnnouncer'
+
 export {
   useElementScrollRestoration,
   ScrollRestoration,
